@@ -1,0 +1,20 @@
+# Arquivos de compilação do módulo do kernel
+*.o
+*.ko
+*.mod
+*.mod.c
+*.dwo
+*.cmd
+Module.symvers
+modules.order
+.tmp_versions/
+
+# Executável da aplicação
+/bbbgpio/app/teste
+
+# Resultados de futuras repetições
+/bbbgpio/resultados_repeticao/
+
+# Arquivos temporários
+*.swp
+*~
